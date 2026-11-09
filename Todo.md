@@ -2,3 +2,4 @@
 * diagrams: add arbitrary tags like new/old
 * add multiple documents per project and easy way to serve them
 * when referring to external files, include line range in link when some part of the code is relevant (authoring guide)
+* when both chat and document window are long, the chat and page scrollbars are shown at the right border side to side and it gets confusing
