@@ -6,7 +6,7 @@ authoring
 diagrams
 
 * add arbitrary tags like new/old
-* add support for protocol field / data visualization
+* add support for protocol field / data visualization / text highlight etc
 
 ux
 
