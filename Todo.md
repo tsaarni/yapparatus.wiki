@@ -9,6 +9,18 @@ diagrams
 
 * add arbitrary tags like new/old
 * add support for protocol field / data visualization / text highlight etc
+* This draws the alert dot below the grid
+
+```
+<Diagram id="escaped-value" caption="Escaping makes each literal % one byte longer." draw={(d) => {
+  d.record([
+    ["In the HTTPProxy\t100%\t4 bytes", { id: "httpproxy-short" }],
+    ["Sent to Envoy\t100%%\t5 bytes", { id: "envoy-short" }],
+    ["In the HTTPProxy\t8193 × %\t8193 bytes", { id: "httpproxy-long" }],
+    ["Sent to Envoy\t8193 × %%\t16386 bytes", { id: "envoy-long", role: "warning" }],
+  ], { title: "A header value before and after escaping", header: "where\tvalue\tlength", mono: true, id: "escaping" })
+}} />
+```
 
 ux
 
