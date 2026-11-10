@@ -16,7 +16,7 @@ diagrams
 }} />
 ```
 
-ux
+ui & ux
 
 * add multiple documents per project and easy way to serve them
 * when both chat and document window are long, the chat and page scrollbars are shown at the right border side to side and it gets confusing
@@ -28,6 +28,24 @@ ux
 </Listing>
 ```
 * When including highlighted code snippets, the highlighted line is little bit intended
+
+
+* Record's right side is missing
+```
+
+<Diagram id="weight-cases" caption="Weights from an HTTPProxy route as Envoy receives them, without the checks." draw={(d) => {
+  const h1 = d.record(["a\t4294967296", "b\t1"], { title: "HTTPProxy weights", header: "service\tweight", mono: true, id: "proxy-truncated" })
+  const e1 = d.record([["a\t0", { category: "Changed silently" }], "b\t1"], { title: "Envoy weights", header: "service\tweight", mono: true, id: "envoy-truncated" })
+  const h2 = d.record(["a\t4294967295", "b\t1"], { title: "HTTPProxy weights", header: "service\tweight", mono: true, id: "proxy-sum" })
+  const e2 = d.record(["a\t4294967295", "b\t1", ["sum\t4294967296", { category: "Rejected by Envoy" }]], { title: "Envoy weights", header: "service\tweight", mono: true, id: "envoy-sum" })
+  d.equalWidth([h1, e1, h2, e2])
+  const r1 = d.row([h1, e1], { gap: 120, align: "start" })
+  const r2 = d.row([h2, e2], { gap: 120, align: "start" })
+  d.column([r1, r2], { gap: 48, align: "start" })
+  d.arrow(h1, e1, "to uint32")
+  d.arrow(h2, e2, "to uint32")
+}} />
+```
 
 install
 
