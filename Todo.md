@@ -1,14 +1,8 @@
 authoring
 
-* github / jira links: add instructions to add links when possible in authoring guide
-* when referring to external files, include line range in link when some part of the code is relevant (authoring guide)
-* add tab groups (e.g. install command for pnpm, npm...)
-* add comparison table (old vs new)
 
 diagrams
 
-* add arbitrary tags like new/old
-* add support for protocol field / data visualization / text highlight etc
 * This draws the alert dot below the grid
 
 ```
@@ -38,9 +32,3 @@ ux
 install
 
 * add npm instructions
-
-```yaml
-allowBuilds:
-  yapparatus@git+https://github.com/tsaarni/yapparatus.git: true
-  esbuild: true
-```
