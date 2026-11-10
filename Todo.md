@@ -28,13 +28,12 @@ ux
 * when both chat and document window are long, the chat and page scrollbars are shown at the right border side to side and it gets confusing
 * copy&paste prompt should have full path to yap project
 * C++ code included as except does not get highlighted
-
 ```
 <Listing id="envoy-latin1" caption="Envoy switches RE2 to Latin-1 mode.">
 <Excerpt from="/-/files/envoy/source/common/common/regex.cc" start="RE2::Options initRe2Options() {" />
 </Listing>
 ```
-
+* When including highlighted code snippets, the highlighted line is little bit intended
 
 install
 
