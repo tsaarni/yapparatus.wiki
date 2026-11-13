@@ -21,3 +21,5 @@ diagrams
   <Step focus="remove">The old cluster is removed last.</Step>
 </Diagram>
 ```
+
+* while in "agent is working" mode, the UI can get out of sync if agent stops and never responds.  add stop button to get back to agent disconnected mode
