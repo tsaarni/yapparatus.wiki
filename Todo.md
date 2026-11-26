@@ -19,7 +19,7 @@
 * Optimize build and single build for output size
 
 
-* New check to compiler?  too tiny font
+* New check to compiler? too wide, too tiny font
 
 ```
 
