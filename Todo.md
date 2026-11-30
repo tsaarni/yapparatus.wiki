@@ -50,3 +50,5 @@
   <Step focus="bootstrap">Bootstrap creates or imports realms, then publishes `PostMigrationEvent`.</Step>
 </Diagram>
 ```
+* optimize the authoring guides
+* change the authoring guide so that by default it propose to user to modify the doc, but not modify by default
