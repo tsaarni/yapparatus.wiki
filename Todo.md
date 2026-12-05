@@ -53,3 +53,5 @@
 * optimize the authoring guides
 * change the authoring guide so that by default it propose to user to modify the doc, but not modify by default
 * selection of text triggers the popup, which is obstructing view a bit. could it be drawn in bit different place (e.g. below) to make this less annoying 
+* add support to export pages as pure markdown, with diagrams as svg files, or as webp animations
+* built-in manual
