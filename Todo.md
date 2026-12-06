@@ -55,4 +55,4 @@
 * selection of text triggers the popup, which is obstructing view a bit. could it be drawn in bit different place (e.g. below) to make this less annoying 
 * have the capability to export pages as pure markdown, diagrams as svg/png (for animated WebP?)
 * built-in manual
-* search
+* search over all pages (browser find is per page only)
