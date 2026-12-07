@@ -56,3 +56,4 @@
 * have the capability to export pages as pure markdown, diagrams as svg/png (for animated WebP?)
 * built-in manual
 * search over all pages (browser find is per page only)
+* diagram compiler could give better guidance, e.g. how many pixels something is overlapping, so agent does not need to do trial-and-error so much
