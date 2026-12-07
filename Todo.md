@@ -58,3 +58,7 @@
 * search over all pages (browser find is per page only)
 * diagram compiler could give better guidance, e.g. how many pixels something is overlapping, so agent does not need to do trial-and-error so much
 * switch fonts to something that do not need to be embedded, to save space on exports.
+
+* sometimes there is error in diagram steps like this 
+  > 1 warning in this diagram
+  > STEP_ONLY_UNUSED fix is stepOnly, but no step focuses it. Focus it in a step, or remove stepOnly.
