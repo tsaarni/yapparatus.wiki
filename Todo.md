@@ -57,3 +57,4 @@
 * built-in manual
 * search over all pages (browser find is per page only)
 * diagram compiler could give better guidance, e.g. how many pixels something is overlapping, so agent does not need to do trial-and-error so much
+* switch fonts to something that do not need to be embedded, to save space on exports.
